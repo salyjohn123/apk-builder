@@ -1,0 +1,32 @@
+{
+  "appName": "My Web App",
+  "packageId": "com.myapp.studio",
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "orientation": "portrait",
+  "themeColor": "#10b981",
+  "statusBarColor": "#10b981",
+  "splashBgColor": "#0b0f19",
+  "splashStyle": "spinner",
+  "splashDuration": 1.5,
+  "iconBg": "#10b981",
+  "iconShape": "shape-squircle",
+  "permissions": [
+    {
+      "name": "android.permission.INTERNET",
+      "label": "Internet"
+    },
+    {
+      "name": "android.permission.VIBRATE",
+      "label": "Vibration"
+    }
+  ],
+  "webview": {
+    "fullscreen": false,
+    "pullToRefresh": true,
+    "enableZoom": false,
+    "offlineCaching": true,
+    "keepScreenAwake": false,
+    "hardwareAcceleration": true
+  }
+}
